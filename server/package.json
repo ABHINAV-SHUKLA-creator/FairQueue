@@ -1,0 +1,21 @@
+{
+  "name": "fairqueue-server",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/booking.test.js test/unit/distributed-contracts.test.js",
+    "test:coverage": "node --experimental-test-coverage --test test/booking.test.js test/unit/distributed-contracts.test.js",
+    "start:distributed": "node src/distributed-server.js",
+    "load": "node scripts/load-test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mongoose": "8.9.5",
+    "redis": "4.7.0"
+  }
+}
